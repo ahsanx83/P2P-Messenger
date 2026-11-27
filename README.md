@@ -14,22 +14,22 @@ for chatting and file transfer. User have to insert the LAN IP address of Chat S
 connect with Chat Server and Log In. User Log In informations are available in [**Users.txt**](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/P2P_Chat_Messenger_Source_Code/P2P_Chat_Server/src/Users.txt).
 
 # Server Running
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-1.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-1.png)
 
 # User Log In
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-2.png?raw=true)
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-3.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-2.png)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-3.png)
 
 # Chat
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-4.png?raw=true)
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-5.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-4.png)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-5.png)
 
 # File Transfer
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-6.png?raw=true)
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-7.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-6.png)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-7.png)
 
 # Delete Friend
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-8.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-8.png)
 
 # Add Friend
-![alt text](https://github.com/ahsanx83/P2P_Chat_Messenger/blob/main/Screenshots/s-9.png?raw=true)
+![alt text](https://github.com/ahsanx83/P2P-Messenger/blob/main/Screenshots/s-9.png)
